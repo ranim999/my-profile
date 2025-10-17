@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Professional profile showcasing web development and data science skills">
+    <meta property="og:title" content="My Professional Profile">
+    <meta property="og:description" content="Web Developer & Data Scientist">
+    <meta property="og:image" content="images/profile.jpg">
+    
+    <title>My Professional Profile</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <nav>
+                <ul class="list-inline">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="card-white">
+            <img src="images/logo.png" alt="Profile Logo" id="logo">
+            <h1>John Doe</h1>
+            <h2>Full Stack Developer & Data Scientist</h2>
+            <p>Passionate about creating elegant solutions using modern web technologies and data analysis.</p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="card-white">
+            <h3>About Me</h3>
+            <p>I specialize in building responsive web applications and analyzing complex datasets to drive business insights.</p>
+            
+            <!-- Tools I Use -->
+            <div class="tools-section">
+                <h4>My Development Stack:</h4>
+                <ul class="list-inline">
+                    <li><img src="images/sublime-text.png" alt="Sublime Text" class="img-circle"></li>
+                    <li><img src="images/github.png" alt="GitHub" class="img-circle"></li>
+                    <li><img src="images/chrome.png" alt="Google Chrome" class="img-circle"></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="card-white">
+            <h3>Technical Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Frontend</h4>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Backend</h4>
+                    <ul>
+                        <li>Python & SQL</li>
+                        <li>Database Design</li>
+                        <li>API Development</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Data Science</h4>
+                    <ul>
+                        <li>Pandas & NumPy</li>
+                        <li>Machine Learning</li>
+                        <li>Data Visualization</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="card-white">
+            <h3>Recent Projects</h3>
+            <div class="project-card">
+                <h4>E-commerce Analytics Dashboard</h4>
+                <p>Built with Python, SQL, and React to analyze customer behavior and sales data.</p>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">React</span>
+            </div>
+            <div class="project-card">
+                <h4>Portfolio Website</h4>
+                <p>Responsive website built with HTML5, CSS3, and JavaScript.</p>
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="card-white">
+            <h3>Contact Me</h3>
+            <ul class="list-inline">
+                <li><a href="https://github.com/johndoe" class="btn-blue">GitHub</a></li>
+                <li><a href="https://linkedin.com/in/johndoe" class="btn-blue">LinkedIn</a></li>
+                <li><a href="mailto:john@example.com" class="btn-blue">Email</a></li>
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
